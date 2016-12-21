@@ -67,3 +67,32 @@ The instructor upload video page can be access by the path:
 ```
 http://localhost:3000/instructor/#/uploadVideo/{id}
 ```
+
+#### Development
+To run the program, you need to install node and npm first. If you are using a Mac OS system, they can easily install using the commend below:
+```
+$ brew install node
+$ brew install npm
+```
+
+To install all the library and requirements specific for this repo, you can run the commend:
+```
+$ cd sage-frontend
+$ npm install
+```
+
+This commend will find and install all the requirement noted in the package.json file under the folder node_modules. To save module to the package.json file run the commend:
+```
+$ npm install <package_name> --save
+```
+
+Then, you need to enter the AWS accessKeyId and secretAccessKey in the file aws-config.json inside the config folder. 
+```
+$ cd sage-frontend/config
+$ cat aws-config.json
+   {
+      "accessKeyId": "Your accessKeyId",
+      "secretAccessKey": "Your secretAccessKey",
+      "region": "us-east-1"
+   }
+```
