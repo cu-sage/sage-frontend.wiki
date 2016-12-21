@@ -16,7 +16,26 @@ Get the student information with the given student id:
 
 [GET /stats/students/{id}](https://github.com/cu-sage/sage-frontend/wiki/GET-%5Cstats%5Cstudents%5C%7Bid%7D)
 
+***
 
 Check the user’s email and password: 
 
 [POST /auth/login](https://github.com/cu-sage/sage-frontend/wiki/POST-%5Cauth%5Clogin)
+
+***
+
+Register the user’s email, password, username and role as student or instructor:
+
+[POST /auth/reg](https://github.com/cu-sage/sage-frontend/wiki/POST-%5Cauth%5Creg)
+
+***
+
+Upload student avatar to the S3 bucket on AWS:
+
+[POST /upload](https://github.com/cu-sage/sage-frontend/wiki/POST-%5Cupload)
+
+***
+
+Upload video to the S3 bucket on AWS:
+
+[POST /uploadVideo](https://github.com/cu-sage/sage-frontend/wiki/POST-%5CuploadVideo)
