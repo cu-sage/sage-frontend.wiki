@@ -18,4 +18,9 @@ Get /stats/instructors/{id}/courses/{cid}/hw/{hid}
 }
 ```
 ###Response on Others
-
+```
+{
+    status: "failed",
+    message: "Not authorized."
+}
+```
