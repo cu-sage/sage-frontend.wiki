@@ -1,7 +1,6 @@
 ### HTTP EndPoints
 
 Get the instructor information by the given instructor id:
-
 [GET /stats/instructors/{id}](https://github.com/cu-sage/sage-frontend/wiki/GET-%5Cstats%5Cinstructors%5C%7Bid%7D)
 
 
