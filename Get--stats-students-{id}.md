@@ -6,6 +6,7 @@ Get /stats/students/{id}
 200, on Success
 403, on Unauthorized
 ###Response Body on Success
+```
 {
   "name": … , 
   "id": … ,
@@ -33,7 +34,13 @@ Get /stats/students/{id}
   "progress": 0.95,
   "badges": [ … ],
   "tutorialID": … 
-###Response Body
-On others
+```
+###Response Body On others
+```
+{
+    status: "failed",
+    message: "Not authorized."
+}
+```
 
 
