@@ -1,11 +1,12 @@
-Description
+###Description
 Get the instructor information by the given instructor id
-Route
+###Route
 Get /stats/instructors/{id}
-Response Code
+###Response Code
 200, on Success
 403, on Unauthorized
-Response on Success
+###Response on Success
+```
 {
   "name": … ,
   "id": … , 
@@ -20,5 +21,11 @@ Response on Success
     }, …
   ]
 }
-Response on Others
-
+```
+###Response on Others
+```
+{
+    status: "failed",
+    message: "Not authorized."
+}
+```
