@@ -39,3 +39,31 @@ Upload student avatar to the S3 bucket on AWS:
 Upload video to the S3 bucket on AWS:
 
 [POST /uploadVideo](https://github.com/cu-sage/sage-frontend/wiki/POST-%5CuploadVideo)
+
+### Path
+####Student Dashboard
+The student overview page can be access by the path:
+```
+http://localhost:3000/student/#/overview/{sid}
+```
+
+The student tasks page can be access by the path:
+```
+http://localhost:3000/student/#/tasks/{sid}
+```
+
+The student account page can be accessed by the path:
+```
+http://localhost:3000/student/#/account/{sid}
+```
+
+####Instructor Dashboard
+The instructor overview page can be access by the path:
+```
+http://localhost:3000/instructor/#/overview/{id}
+```
+
+The instructor upload video page can be access by the path:
+```
+http://localhost:3000/instructor/#/uploadVideo/{id}
+```
